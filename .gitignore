@@ -1,3 +1,7 @@
+# Bundles compilados (generados por `pnpm run build` / `pnpm run dev`)
+public/build/
+public/*/build/
+
 # Logs
 logs
 *.log
